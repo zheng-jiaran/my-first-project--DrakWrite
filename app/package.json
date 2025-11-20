@@ -16,9 +16,9 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "node ./darkwrite-builder.js",
+    "build": "npm run build:win",
     "preview": "vite preview",
-    "build:pre": "npm-run-all --serial licenses build:vite",
+    "build:pre": "npm-run-all --serial build:vite",
     "build:vite": "vite build",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "format": "prettier . --write",
